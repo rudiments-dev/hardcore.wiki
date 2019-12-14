@@ -30,6 +30,10 @@
 
 # Composite
 ## [Projection](https://github.com/rudiments-dev/hardcore/wiki/Memory#projection)
+### [Saga](https://github.com/rudiments-dev/hardcore/wiki/Memory#saga)
+### [ES](https://github.com/rudiments-dev/hardcore/wiki/Memory#event-sourcing)
+### [Stack](https://github.com/rudiments-dev/hardcore/wiki/Memory#stack)
+### [Cache](https://github.com/rudiments-dev/hardcore/wiki/Memory#cache)
 ## Pipes & Drains
 Набор обработчиков типовых потребностей прикладного приложения.
 Предполагается, что `Application` и `Module` через `Router` добавляют обработку проходящих `Message`.
