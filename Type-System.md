@@ -1,4 +1,4 @@
-![Type System](https://raw.githubusercontent.com/wiki/rudiments-dev/hardcore/images/TypeSystem.svg)
+![Type System](https://raw.githubusercontent.com/wiki/rudiments-dev/hardcore/images/Thing.png)
 ## Примитивные типы
 Нужны для универсального представления полей, оторванного от конкретной реализации (в JVM, JSON, DB и т.д.).
 * число
