@@ -7,25 +7,25 @@ CRUD+ для ADT[Thing]
   * OnlyOne
 
 Начальное наполнение
-  * Thing
-  * Abstract
-  * Type
-  * OnlyOne
-  * Algebraic
-  * Plain
-    * Bool
-    * Text
-    * Number
-    * Date/Time/Datetime
-    * UUID
-  * ADT[NumberSize]
-  * ADT[NumberFormat]
-  * List
-  * Index
-  * Field
-  * ADT[Ref]
-    * Instance
-    * ADT[ID]
+* Thing
+* Abstract
+* Type
+* OnlyOne
+* Algebraic
+* Plain
+  * Bool
+  * Text
+  * Number
+  * Date/Time/Datetime
+  * UUID
+* ADT[NumberSize]
+* ADT[NumberFormat]
+* List
+* Index
+* Field
+* ADT[Ref]
+  * Instance
+  * ADT[ID]
 
 Реализованы: наследование, объединение в ADT, валидация полей по Type в Instance.
 
