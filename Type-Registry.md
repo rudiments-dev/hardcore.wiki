@@ -16,7 +16,7 @@ CRUD+ для ADT[Thing]
   * Bool
   * Text
   * Number
-  * Date/Time/Datetime
+  * Date/Time/Timestamp
   * UUID
 * ADT[NumberSize]
 * ADT[NumberFormat]
