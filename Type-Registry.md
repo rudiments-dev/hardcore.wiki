@@ -5,6 +5,7 @@ CRUD+ для ADT[Thing]
   * Type
   * Abstract
   * OnlyOne
+  * Algebraic
 
 Начальное наполнение
 * Thing
