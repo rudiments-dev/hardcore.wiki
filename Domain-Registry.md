@@ -1,18 +1,17 @@
-Приложение для работы с системой типов как с модулем.
+Приложение для работы с доменом как с модулем.
+
 # Roadmap
 ## PoC
 CRUD+ для ADT[Thing]
-  * Type
+  * Spec
   * Abstract
-  * OnlyOne
-  * Algebraic
+  * The
 
 Начальное наполнение
 * Thing
 * Abstract
-* Type
-* OnlyOne
-* Algebraic
+* Spec
+* The
 * Plain
   * Bool
   * Text
@@ -23,16 +22,11 @@ CRUD+ для ADT[Thing]
 * ADT[NumberFormat]
 * List
 * Index
-* Field
-* ADT[Ref]
-  * Instance
-  * ADT[ID]
+* ValueSpec
 
-Реализованы: наследование, объединение в ADT, валидация полей по Type в Instance.
+Реализованы: наследование, объединение в ADT, валидация полей Instance по Spec, Module[ADT] на примере DomainModule
 
 Осталось:
-* Encoder/Decoder[ADT]
-* Module[ADT[Thing]]
 * перемещение (rename)
 * контракты
 * первоначальное наполнение в виде дампа
@@ -43,12 +37,10 @@ CRUD+ для ADT[Thing]
 ## MVP
 * Ref[Thing] в TypeSystem, Algebraic, List, Index
 * Возможно сделать Ref[Thing] насквозь - в Instance, Field?
-* отделить имена от Field и Thing? - тогда rename через Put не получится
-* Recons в дополнение к CRUD+Batch
-* ScalaTypes как синонимы в TypeSystem
+* value в The, ScalaTypes как синонимы в Domain
 
 ## Product
 * версионирование
 * маппинги
 * конфиги и контекст Config => Context, (RequestContext, CommandContext, Command) => (CommandContext, Event)?
-* реконс с валидацией
+* валидация
