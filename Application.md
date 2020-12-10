@@ -1,3 +1,5 @@
+![General Module](https://raw.githubusercontent.com/wiki/rudiments-dev/hardcore/images/App.svg)
+
 `Application` состоит из `Component`ов, служит их общей границей со внешним миром, управляет разделяемыми ресурсами (портами, коннекшнами).
 При старте `Application` инициирует и группирует компоненты:
 * объединяет порты одного типа в запуск низкоуровневой библиотеки-сервера
